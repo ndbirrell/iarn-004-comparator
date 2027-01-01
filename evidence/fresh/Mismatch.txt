@@ -1,0 +1,18 @@
+Mismatch.lean:135:2: error: Type mismatch
+  Readout.exact_gap
+has type
+  IsGreatest (Readout.levels (11 / 200) Readout.Example.P Readout.Example.Q) (3 / 6250)
+but is expected to have type
+  IsGreatest (levels (11 / 200) P Q) (4 / 6250)
+'CheckReadout.mean_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.binary_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.ternary_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.exact_gap' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CheckReadout.no_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.binary_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.ternary_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.finite_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.constants_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.binary_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.cubic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckReadout.varying_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

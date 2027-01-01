@@ -1,0 +1,35 @@
+b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6  Light.lean
+045ff344a3219db704114682d0e65730bf239d325b7d781078b1a486f604b4cf  Solution.lean
+14f07592dfd548f1cd57337727e695ffbe4e421c9f8c675c494960493e75a585  Separation.lean
+61fd24afa5222128e2c07621030b83a01ce4123d25065dba8637edc4f3d83ff0  Asymptotics.lean
+03016349a4db4a87d6ecdc6d0972147386681c25c5289948293fb297ce6cfdbf  Bridge.lean
+78da0dd76d4abf6df65594d93f0aa9b689e88d9fc5c5bf1b72b75c3bd3652241  Audit.lean
+985f5dc6457bd2cfee7ba8dc22246aa5cffeeeebf99d984d92263938b44f3c3b  Challenge.lean
+48e90229d836fa661166448e6ebfa826d00015d0454f3422bdc00ec1c72df123  comparator.json
+32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e  lean-toolchain
+16698f1a2eb54729a5ccb8f2fb25c92c544b77960a18119c93e31a84f5ba4194  lakefile.toml
+8629a68e63e12de2e75f56b4cc295fa5463392a7aaa27f33dbb2cc72f878f589  lake-manifest.json
+4fc8bef5862639146a5838993b382185eb9229db094c0c3170af89e0d74d2443  verify.py
+Modules rebuilt and kernel-replayed: Light, Solution, Separation, Asymptotics, Bridge
+Trusted project imports: none
+Direct statement and definition text comparison passed.
+lean --version | exit 0 | 0.1 s
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -j1 -DautoImplicit=false Challenge.lean | exit 0 | 9.4 s
+lean -j1 -DautoImplicit=false -o Light.olean Light.lean | exit 0 | 115.9 s
+lean -j1 -DautoImplicit=false -o Solution.olean Solution.lean | exit 0 | 9.8 s
+lean -j1 -DautoImplicit=false -o Separation.olean Separation.lean | exit 0 | 33.6 s
+lean -j1 -DautoImplicit=false -o Asymptotics.olean Asymptotics.lean | exit 0 | 50.5 s
+lean -j1 -DautoImplicit=false -o Bridge.olean Bridge.lean | exit 0 | 10.1 s
+lean -j1 -DautoImplicit=false Audit.lean | exit 0 | 10.2 s
+Checked 256 public theorem statements. Dependencies: Classical.choice, Quot.sound, propext
+lean -j1 -DautoImplicit=false Applications.lean | exit 0 | 10.3 s
+Checked 12 public theorem statements. Dependencies: Classical.choice, Quot.sound, propext
+lean -j1 -DautoImplicit=false Mismatch.lean | exit 1 | 9.3 s
+Positive applications checked. The deliberate 4/6250 claim was rejected as expected.
+leanchecker -v Bridge | exit 0 | 40.6 s
+leanchecker -v Asymptotics | exit 0 | 55.8 s
+leanchecker -v Separation | exit 0 | 38.7 s
+leanchecker -v Solution | exit 0 | 36.2 s
+leanchecker -v Light | exit 0 | 58.7 s
+PASS. Local Lean kernel replay with imports trusted at each step. No external certification.
