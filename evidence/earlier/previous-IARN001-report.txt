@@ -1,0 +1,17 @@
+Light.lean    b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6
+Solution.lean    045ff344a3219db704114682d0e65730bf239d325b7d781078b1a486f604b4cf
+Audit.lean    445cff086310ea5efcff9a869f311cbc939f2f6130322ef5ba92ca83afc3e843
+lean-toolchain    32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e
+lakefile.toml    f2b93056aa12875ab19d68d132670451e8ef8de7a447da81697136c290cbc208
+lake-manifest.json    8629a68e63e12de2e75f56b4cc295fa5463392a7aaa27f33dbb2cc72f878f589
+Index.tsv    487bdd1960908fe423b40e31ef21195409ba8ca1316287244a1406ec393df68d
+lean --version    exit 0    0.2 s
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -DautoImplicit=false -o Light.olean Light.lean    exit 0    170.1 s
+lean -DautoImplicit=false -o Solution.olean Solution.lean    exit 0    70.1 s
+lean Audit.lean    exit 0    44.1 s
+Public theorem declarations audited: 390
+Dependencies: Classical.choice, Quot.sound, propext
+leanchecker -v Light    exit 0    325.8 s
+leanchecker -v Solution    exit 0    134.1 s
+PASS

@@ -1,0 +1,37 @@
+IARN-004 | Sharp limits | Local verification, 1 January 2027
+Lean 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d
+One worker. The earlier builds of Light and Solution were on LEAN_PATH.
+
+lean -j1 -DautoImplicit=false -o Separation.olean Separation.lean           exit 0
+lean -j1 -DautoImplicit=false -o Asymptotics.olean Asymptotics.lean        exit 0
+lean -j1 -DautoImplicit=false Audit.lean                                  exit 0
+leanchecker -v Asymptotics                                               exit 0
+
+The commands above abbreviate local paths. The adjacent logs are the original
+command outputs. Empty build logs mean no diagnostics. The build, audit and
+kernel replay were run directly. The supplied verify.py automates a new run.
+
+Named theorems in Asymptotics: 180 including private helpers.
+Explicit public theorem names checked for transitive axioms: 129.
+Axioms: Classical.choice, Quot.sound, propext.
+No additional axioms detected by the audit.
+PASS. Asymptotics was replayed against its imports by Lean's kernel.
+
+This is local evidence, not third-party certification. The previous-* files
+are earlier evidence for the unchanged Separation source and IARN-001.
+They are not additional kernel replays performed during this run.
+The previous manifest/configuration and verifier hashes in those historical
+records concern their respective packages. The old IARN-001 source comment
+preserves the original author attribution.
+
+SHA-256 of sources and configuration in this package
+b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6  Light.lean
+045ff344a3219db704114682d0e65730bf239d325b7d781078b1a486f604b4cf  Solution.lean
+14f07592dfd548f1cd57337727e695ffbe4e421c9f8c675c494960493e75a585  Separation.lean
+61fd24afa5222128e2c07621030b83a01ce4123d25065dba8637edc4f3d83ff0  Asymptotics.lean
+d1e73a2476927521046f358c0bf9ace44b0dae032de4f97fd4d501577f931b3a  Audit.lean
+842f75d32fdc7a706219efed6832fc774bbcb2f4c7242928663790a8bca46074  Index.tsv
+32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e  lean-toolchain
+8677d98bd0fdd1729f12236d01b2ce1e5d823ca7628e90f4e70a9d0a2a8487b3  lakefile.toml
+8629a68e63e12de2e75f56b4cc295fa5463392a7aaa27f33dbb2cc72f878f589  lake-manifest.json
+1d197cabe530b7926b701c4d8362c65f11734ace99c0db0463d7ad1d5590f5aa  verify.py

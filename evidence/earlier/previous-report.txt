@@ -1,0 +1,18 @@
+Light.lean  b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6
+Solution.lean  045ff344a3219db704114682d0e65730bf239d325b7d781078b1a486f604b4cf
+Separation.lean  14f07592dfd548f1cd57337727e695ffbe4e421c9f8c675c494960493e75a585
+Audit.lean  ebcc7a4b1ea175ced419fbffb8d803013f969dde181fa406e688816fc86b87b7
+Index.tsv  82cd9bae29f190c1766c4aaa2bfca2082b580858780f4d0e387363bf4684a28b
+lean-toolchain  32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e
+lakefile.toml  c60437377d7dc51b32b4e7fcfed4a4117b3d75ea8dd8892d123d2e1392b1b9cd
+lake-manifest.json  8629a68e63e12de2e75f56b4cc295fa5463392a7aaa27f33dbb2cc72f878f589
+verify.py  259889fcb3f69dad67621811e0e626ab461977a2da4e65d5c47fe694ba546bfd
+Mode: reuse compiled Light and Solution
+lean --version | exit 0 | 0.3 s
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -j1 -DautoImplicit=false -o Separation.olean Separation.lean | exit 0 | 121.9 s
+lean -j1 -DautoImplicit=false Audit.lean | exit 0 | 33.2 s
+Public theorem declarations audited: 115
+Dependencies: Classical.choice, Quot.sound, propext
+leanchecker -v Separation | exit 0 | 139.8 s
+PASS. Lean kernel replay of Separation with imports trusted at each step.
