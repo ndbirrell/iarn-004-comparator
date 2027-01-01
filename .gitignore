@@ -1,0 +1,13 @@
+.lake/
+local-run/
+__pycache__/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ndjson
+*.log
+!evidence/*.log
+!evidence/earlier/*.log
+*.aux
+*.out

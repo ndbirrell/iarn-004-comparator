@@ -1,0 +1,13 @@
+declaration	Bridge.lean	Challenge.lean
+Readout.mean_criterion	257	122
+Readout.binary_repair	262	127
+Readout.ternary_game	270	135
+Readout.exact_gap	280	145
+Readout.no_source	286	148
+Readout.binary_ceiling	292	151
+Readout.ternary_floor	295	154
+Readout.finite_separation	298	157
+Readout.constants_positive	302	161
+Readout.binary_limit	305	164
+Readout.cubic_limit	309	168
+Readout.varying_limit	313	172

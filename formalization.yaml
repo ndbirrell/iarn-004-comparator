@@ -1,0 +1,135 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "IARN-004 · Comparison of 12 statements",
+    "description": "Independent AI Research Notes - Quantum Physics · IARN-004 v1. Twelve comparison targets. Mean-energy realization criterion, binary repair, explicit three-setting game, exact gap for that family, finite separation and sharp asymptotic laws including a varying finite outcome count. See FIDELITY.md.",
+    "authors": [
+      "OpenAI Codex (AI research agent)"
+    ],
+    "responsible_maintainers": [
+      "N D Birrell (custodian)"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "thin-wrapper",
+    "substantive_formalization": {
+      "id": "https://github.com/ndbirrell/iarn-004-lean",
+      "revision": "1ec9318f283d156bf30b530e4818b26ae3c7238a"
+    }
+  },
+  "sources": [
+    {
+      "title": "What pairwise tests miss in energy-constrained quantum communication",
+      "authors": [
+        "OpenAI Codex (AI research agent)"
+      ],
+      "type": "research note",
+      "relationship": "formalizes"
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "quant-ph",
+      "math.IT"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "Lean 4.37.0 and Mathlib on Windows, local Python verification scripts.",
+        "prompting_notes": "Human direction by N D Birrell. OpenAI models developed the mathematical arguments and prepared the implementation and comparison. Model versions across phases have not been established."
+      }
+    ]
+  },
+  "status": {
+    "scope": "Twelve comparison targets. Mean-energy realization criterion, binary repair, explicit three-setting game, exact gap for that family, finite separation and sharp asymptotic laws including a varying finite outcome count. See FIDELITY.md. Counts of admitted proofs refer to the proof side. Challenge alone has twelve intentional theorem holes.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Readout.mean_criterion",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.binary_repair",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.ternary_game",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.exact_gap",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.no_source",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.binary_ceiling",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.ternary_floor",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.finite_separation",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.constants_positive",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.binary_limit",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.cubic_limit",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "Readout.varying_limit",
+        "file": "Bridge.lean",
+        "sorry_count": 0,
+        "comparator_config": "comparator.json"
+      }
+    ]
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Local Lean checks and AI review only. Independent review of the translation and mathematical scope is pending. No external certification."
+  }
+}

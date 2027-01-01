@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bridge",
+  "theorem_names": [
+    "Readout.mean_criterion",
+    "Readout.binary_repair",
+    "Readout.ternary_game",
+    "Readout.exact_gap",
+    "Readout.no_source",
+    "Readout.binary_ceiling",
+    "Readout.ternary_floor",
+    "Readout.finite_separation",
+    "Readout.constants_positive",
+    "Readout.binary_limit",
+    "Readout.cubic_limit",
+    "Readout.varying_limit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
